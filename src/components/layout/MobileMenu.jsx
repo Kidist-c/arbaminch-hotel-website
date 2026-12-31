@@ -6,7 +6,7 @@ function MobileMenu({ isOpen, onClose }) {
     <nav
       id="mobile-menu"
       aria-label="Mobile"
-      className={`absolute inset-x-0 top-full max-h-[calc(100dvh-5rem)] overflow-y-auto border-b border-line bg-cream transition-all duration-300 lg:hidden ${
+      className={`absolute inset-x-0 top-full max-h-[calc(100dvh-5rem)] overflow-y-auto border-b border-line bg-cream transition-[opacity,translate,visibility] duration-300 ease-out lg:hidden ${
         isOpen ? 'visible translate-y-0 opacity-100' : 'invisible -translate-y-2 opacity-0'
       }`}
     >
@@ -32,7 +32,7 @@ function MobileMenu({ isOpen, onClose }) {
         <Link
           to="/reservation"
           onClick={onClose}
-          className="block bg-forest py-3.5 text-center text-sm font-semibold text-white"
+          className="rounded-full block bg-forest py-3.5 text-center text-sm font-semibold text-white"
         >
           Request a Stay
         </Link>

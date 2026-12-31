@@ -73,7 +73,7 @@ function Header() {
           <Link
             to="/reservation"
             onClick={closeMenu}
-            className="hidden border border-forest px-5 py-3 text-sm font-semibold text-forest transition-colors hover:bg-forest hover:text-white sm:block"
+            className="rounded-full hidden border border-forest px-5 py-3 text-sm font-semibold text-forest transition-colors hover:bg-forest hover:text-white sm:block"
           >
             Request a Stay
           </Link>
@@ -84,7 +84,7 @@ function Header() {
             aria-expanded={isOpen}
             aria-controls="mobile-menu"
             aria-label="Menu"
-            className="flex size-11 items-center justify-center text-forest lg:hidden"
+            className="rounded-full flex size-11 items-center justify-center text-forest lg:hidden"
           >
             {isOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
           </button>

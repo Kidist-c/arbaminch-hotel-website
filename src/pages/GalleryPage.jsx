@@ -25,7 +25,7 @@ function GalleryPage() {
             type="button"
             onClick={() => setCategory(name)}
             aria-pressed={name === category}
-            className={`min-h-11 border px-5 text-sm font-semibold transition-colors ${
+            className={`rounded-full min-h-11 border px-5 text-sm font-semibold transition-colors ${
               name === category
                 ? 'border-forest bg-forest text-white'
                 : 'border-line text-forest hover:border-forest'

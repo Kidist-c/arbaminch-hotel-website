@@ -6,7 +6,7 @@ const variants = {
 }
 
 function Button({ to, variant = 'primary', className = '', children, ...props }) {
-  const classes = `inline-block px-8 py-4 text-center text-sm font-semibold transition-colors ${variants[variant]} ${className}`
+  const classes = `inline-block rounded-full px-8 py-4 text-center text-sm font-semibold transition active:scale-95 ${variants[variant]} ${className}`
 
   if (to) {
     return (

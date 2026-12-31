@@ -48,7 +48,7 @@ function RequestSummary({ values, onEdit }) {
         <Button onClick={copy}>Copy summary</Button>
         <Button variant="outline" onClick={onEdit}>Edit details</Button>
         {whatsAppUrl && (
-          <a href={whatsAppUrl} target="_blank" rel="noreferrer" className="border border-forest px-8 py-4 text-center text-sm font-semibold text-forest">
+          <a href={whatsAppUrl} target="_blank" rel="noreferrer" className="rounded-full border border-forest px-8 py-4 text-center text-sm font-semibold text-forest">
             Open in WhatsApp
           </a>
         )}

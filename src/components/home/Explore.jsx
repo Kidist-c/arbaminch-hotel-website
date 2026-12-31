@@ -49,7 +49,7 @@ function Explore() {
         </p>
         <Link
           to="/reservation"
-          className="mt-10 inline-block bg-gold px-8 py-4 text-sm font-semibold text-forest transition-colors hover:bg-white focus-visible:outline-white"
+          className="rounded-full mt-10 inline-block bg-gold px-8 py-4 text-sm font-semibold text-forest transition-colors hover:bg-white focus-visible:outline-white"
         >
           Plan Your Stay
         </Link>

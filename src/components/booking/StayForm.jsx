@@ -4,7 +4,7 @@ import { nextDay, toDateValue } from '../../utils/dates'
 import Button from '../common/Button'
 
 const fieldClass =
-  'mt-2 block h-12 w-full min-w-0 border border-line bg-white px-3 text-base text-charcoal'
+  'mt-2 block h-12 w-full min-w-0 rounded-lg border border-line bg-white px-3 text-base text-charcoal'
 
 // Date and guest form. Pass roomSlug to request a specific room;
 // stacked keeps one field per row for narrow columns.

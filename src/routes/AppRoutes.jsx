@@ -1,6 +1,6 @@
 import { Route, Routes } from 'react-router'
 import Layout from '../components/layout/Layout'
-import PlaceholderPage from '../pages/PlaceholderPage'
+import NotFoundPage from '../pages/NotFoundPage'
 import AboutPage from '../pages/AboutPage'
 import ContactPage from '../pages/ContactPage'
 import GalleryPage from '../pages/GalleryPage'
@@ -20,7 +20,7 @@ function AppRoutes() {
         <Route path="about" element={<AboutPage />} />
         <Route path="contact" element={<ContactPage />} />
         <Route path="reservation" element={<ReservationPage />} />
-        <Route path="*" element={<PlaceholderPage title="Page not found" />} />
+        <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>
   )

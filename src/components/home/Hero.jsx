@@ -19,7 +19,7 @@ function Hero() {
           <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-8">
             <Link
               to="/reservation"
-              className="bg-gold px-8 py-4 text-center text-sm font-semibold text-forest transition-colors hover:bg-white focus-visible:outline-white"
+              className="rounded-full bg-gold px-8 py-4 text-center text-sm font-semibold text-forest transition-colors hover:bg-white focus-visible:outline-white"
             >
               Request a Stay
             </Link>

@@ -2,7 +2,7 @@ import { ChevronLeft, ChevronRight, X } from 'lucide-react'
 import { useEffect, useRef } from 'react'
 
 const buttonClass =
-  'flex size-12 items-center justify-center border border-white/40 text-white hover:bg-white hover:text-forest focus-visible:outline-white'
+  'rounded-full flex size-12 items-center justify-center border border-white/40 text-white hover:bg-white hover:text-forest focus-visible:outline-white'
 
 // Smallest horizontal finger movement, in pixels, that counts as a swipe
 const SWIPE_DISTANCE = 50
