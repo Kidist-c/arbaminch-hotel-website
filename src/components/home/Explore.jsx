@@ -20,7 +20,7 @@ function Explore() {
   return (
     <section aria-labelledby="explore-title" className="bg-forest py-20 text-white sm:py-28">
       <Container>
-        <h2 id="explore-title" className="max-w-3xl font-serif text-5xl font-medium sm:text-7xl">
+        <h2 id="explore-title" className="max-w-3xl font-serif text-4xl font-medium sm:text-5xl">
           Explore Arba Minch
         </h2>
         <p className="mt-6 max-w-xl leading-loose">
