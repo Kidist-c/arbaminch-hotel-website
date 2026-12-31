@@ -1,5 +1,5 @@
-function FormField({ label, name, error, multiline, ...props }) {
-  const Control = multiline ? 'textarea' : 'input'
+function FormField({ label, name, error, multiline, as, ...props }) {
+  const Control = as ?? (multiline ? 'textarea' : 'input')
   const errorId = `${name}-error`
 
   return (
@@ -13,7 +13,7 @@ function FormField({ label, name, error, multiline, ...props }) {
         required
         aria-invalid={Boolean(error)}
         aria-describedby={error ? errorId : undefined}
-        className={`mt-2 block w-full border bg-white px-3 py-3 text-base ${error ? 'border-red-700' : 'border-line'}`}
+        className={`mt-2 block min-h-12 w-full min-w-0 border bg-white px-3 py-3 text-base ${error ? 'border-red-700' : 'border-line'}`}
         {...props}
       />
       {error && (

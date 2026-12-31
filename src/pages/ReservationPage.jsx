@@ -1,25 +1,23 @@
 import { useSearchParams } from 'react-router'
 import Container from '../components/common/Container'
-import { getRoomBySlug } from '../data/rooms'
+import PageIntro from '../components/common/PageIntro'
+import ReservationForm from '../components/reservation/ReservationForm'
 
 function ReservationPage() {
   const [searchParams] = useSearchParams()
-  const room = getRoomBySlug(searchParams.get('room'))
 
   return (
-    <Container className="py-24">
-      <h1 className="font-serif text-5xl text-forest">Request a Stay</h1>
-      {room && <p className="mt-6 font-semibold">Room: {room.name}</p>}
-      {searchParams.has('checkIn') && (
-        <p className="mt-6">
-          Check-in {searchParams.get('checkIn')}, check-out {searchParams.get('checkOut')},
-          guests: {searchParams.get('guests')}
+    <>
+      <PageIntro title="Request a Stay" description="Tell us when you would like to visit, then review your request." />
+      <Container className="pb-20">
+        <p className="mt-6 border-l-4 border-gold bg-white p-4 text-sm leading-relaxed">
+          <strong>Demo mode.</strong> This is a concept hotel. Nothing is booked or paid for,
+          availability is not checked, and this site does not send or save your details.
         </p>
-      )}
-      <p className="mt-4 text-muted">
-        The full request form comes in Phase 12. Nothing has been sent or booked.
-      </p>
-    </Container>
+        {/* A new query string starts a fresh form */}
+        <ReservationForm key={searchParams.toString()} params={searchParams} />
+      </Container>
+    </>
   )
 }
 

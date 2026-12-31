@@ -8,4 +8,6 @@ export const contactDetails = [
 ]
 
 // Set VITE_WHATSAPP_NUMBER in .env.local; the link stays hidden without a valid number
+export const buildWhatsAppUrl = (message) =>
+  toWhatsAppUrl(import.meta.env.VITE_WHATSAPP_NUMBER, message)
 export const whatsAppUrl = toWhatsAppUrl(import.meta.env.VITE_WHATSAPP_NUMBER)
