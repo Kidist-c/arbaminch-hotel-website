@@ -7,11 +7,20 @@
   --color-charcoal: #242424;
   --color-muted: #6D706B;
   --color-line: #E7E3DA;
+  --animate-fade: fade 0.3s ease-out;
+  @keyframes fade {
+    from { opacity: 0; }
+  }
   --font-serif: "Cormorant Garamond", Georgia, serif;
   --font-sans: "Manrope", system-ui, sans-serif;
 }
 
 @layer base {
+  /* Stop the page scrolling behind an open dialog */
+  body:has(dialog[open]) {
+    overflow: hidden;
+  }
+
   body {
     @apply bg-cream font-sans text-charcoal antialiased;
   }
