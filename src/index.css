@@ -1,1 +1,28 @@
 @import "tailwindcss";
+
+@theme {
+  --color-forest: #18382D;
+  --color-cream: #F8F5EF;
+  --color-gold: #C3A46B;
+  --color-charcoal: #242424;
+  --color-muted: #6D706B;
+  --color-line: #E7E3DA;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-cream font-sans text-charcoal antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-4 outline-forest;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
