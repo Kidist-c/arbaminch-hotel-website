@@ -1,7 +1,7 @@
 import { rooms } from '../../data/rooms'
 import Container from '../common/Container'
 import SectionHeading from '../common/SectionHeading'
-import RoomCard from '../rooms/RoomCard'
+import RoomGrid from '../rooms/RoomGrid'
 
 function FeaturedRooms() {
   return (
@@ -12,13 +12,7 @@ function FeaturedRooms() {
           title="Rooms & Suites"
           description="Choose the space that suits your stay. All rooms and prices are illustrative, as this is a concept hotel."
         />
-        <ul className="mt-12 grid gap-x-8 gap-y-14 md:grid-cols-2 xl:grid-cols-4">
-          {rooms.map((room) => (
-            <li key={room.slug}>
-              <RoomCard room={room} />
-            </li>
-          ))}
-        </ul>
+        <RoomGrid rooms={rooms} className="mt-12 xl:grid-cols-4" />
       </Container>
     </section>
   )

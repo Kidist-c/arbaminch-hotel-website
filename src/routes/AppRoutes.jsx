@@ -4,13 +4,14 @@ import PlaceholderPage from '../pages/PlaceholderPage'
 import HomePage from '../pages/HomePage'
 import RoomDetailsPage from '../pages/RoomDetailsPage'
 import ReservationPage from '../pages/ReservationPage'
+import RoomsPage from '../pages/RoomsPage'
 
 function AppRoutes() {
   return (
     <Routes>
       <Route element={<Layout />}>
         <Route index element={<HomePage />} />
-        <Route path="rooms" element={<PlaceholderPage title="Rooms & Suites" />} />
+        <Route path="rooms" element={<RoomsPage />} />
         <Route path="rooms/:slug" element={<RoomDetailsPage />} />
         <Route path="gallery" element={<PlaceholderPage title="Gallery" />} />
         <Route path="about" element={<PlaceholderPage title="About" />} />
